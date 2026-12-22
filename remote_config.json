@@ -1,0 +1,16 @@
+{
+  "configVersion": 1,
+  "forceApply": false,
+  "defaultTheme": "NasdamPurple",
+  "customPrimaryHex": "#8B5CF6",
+  "customAccentHex": "#C084FC",
+  "customBgHex": "#07060C",
+  "enableGlowEffects": true,
+  "enableAnimations": true,
+  "appWallpaperFile": "",
+  "appWallpaperOpacity": 0.35,
+  "heroTitle": "NASDAM OPTI",
+  "heroBadge": "ULTIMATE UNIVERSAL WINDOWS OPTIMIZER",
+  "announcement": "",
+  "announcementColorHex": "#8B5CF6"
+}
